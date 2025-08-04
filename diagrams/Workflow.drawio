@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36" version="27.1.4">
+  <diagram name="Page-1" id="Y68XEP3fUPU-vfzeS8P7">
+    <mxGraphModel dx="640" dy="679" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="LgwoMy2L4tHRqiLk-kKz-1" target="LgwoMy2L4tHRqiLk-kKz-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-1" value="BeagleBone UART接收字串" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="458.75" y="129" width="172.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="LgwoMy2L4tHRqiLk-kKz-2" target="LgwoMy2L4tHRqiLk-kKz-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-2" value="建立 BLE 封包 bitstream" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="208" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="LgwoMy2L4tHRqiLk-kKz-3" target="LgwoMy2L4tHRqiLk-kKz-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-3" value="將每個 byte 轉成 8-bit array" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="465" y="287" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="LgwoMy2L4tHRqiLk-kKz-4" target="LgwoMy2L4tHRqiLk-kKz-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-4" value="主程式寫入 bitstream 到共享記憶體" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="485" y="366" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="LgwoMy2L4tHRqiLk-kKz-5" target="LgwoMy2L4tHRqiLk-kKz-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-5" value="啟動 PRU 讀這些 bit" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="657.5" y="366" width="135" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-7" value="PRU 執行 .bin 內部邏輯，依照 bitstream 切換 GPIO（反射 BLE 封包）" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="287" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="LgwoMy2L4tHRqiLk-kKz-14" target="LgwoMy2L4tHRqiLk-kKz-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-14" value="AMM-3738-B-R 麥克風接收環境音" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="295" y="287" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="LgwoMy2L4tHRqiLk-kKz-15" target="LgwoMy2L4tHRqiLk-kKz-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-15" value="ESP32 由電壓計算音量" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="208" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="LgwoMy2L4tHRqiLk-kKz-17" target="LgwoMy2L4tHRqiLk-kKz-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-17" value="將音量訊息包裝成 UART封包" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="300" y="129" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-23" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;ESP32&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="100" width="70" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-24" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;BeagleBone&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="505" y="100" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LgwoMy2L4tHRqiLk-kKz-25" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;PRU&lt;span&gt;&amp;nbsp;&lt;/span&gt;&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="710" y="260" width="60" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

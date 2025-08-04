@@ -1,0 +1,14 @@
+# Ignore build and temp files
+*.o
+*.bin
+*.log
+*.save
+*.xlsx
+*.drawio
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
